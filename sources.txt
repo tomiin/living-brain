@@ -1,0 +1,22 @@
+# What the brain indexes. One rule per line:  glob (relative to BRAIN_ROOT) | status | local
+#
+# status  verified    = run and checked, or traced to source
+#         unverified  = useful notes and guides that were true when written
+#         idea        = plans and parked ideas, ranked lower in search
+#         auto        = verified if the file's own front matter description says "verified"
+# local   put the word  local  in the third column to keep a whole file away from cloud models.
+#         Separately, any section that matches LOCAL_PATTERNS in brain.py (for example "NDA"
+#         or "confidential") is marked local-only automatically.
+#
+# A note's own front matter (status: verified) wins over its rule.
+# The first rule that matches a file wins. ** matches any number of folders.
+#
+# These rules fit the sample notes in examples/notes. When you point BRAIN_ROOT at your
+# own notes, replace them with globs for your own folders.
+
+findings/*.md | verified
+guides/*.md | unverified
+ideas/*.md | idea
+private/*.md | unverified | local
+# Notes saved with `remember` and copied here by `sync-inbox`.
+inbox/*.md | unverified

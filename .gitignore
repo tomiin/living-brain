@@ -1,0 +1,12 @@
+# The index is rebuilt from your notes. Never commit it.
+*.db
+*.db-wal
+*.db-shm
+# Notes saved by `remember` before you review them.
+inbox/
+# Secrets and local settings.
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store

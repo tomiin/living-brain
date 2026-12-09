@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "living-brain": {
+      "command": "python3",
+      "args": ["/ABSOLUTE/PATH/TO/living-brain/brain.py", "serve"],
+      "env": {
+        "BRAIN_ROOT": "/ABSOLUTE/PATH/TO/YOUR/NOTES",
+        "BRAIN_SOURCES": "/ABSOLUTE/PATH/TO/living-brain/sources.txt",
+        "BRAIN_DB": "/ABSOLUTE/PATH/TO/HOME/.living-brain/brain.db",
+        "BRAIN_INBOX": "/ABSOLUTE/PATH/TO/HOME/.living-brain/inbox",
+        "BRAIN_AUDIENCE": "cloud"
+      }
+    }
+  }
+}
