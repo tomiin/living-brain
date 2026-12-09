@@ -6,6 +6,8 @@ You keep plain Markdown notes. Living Brain turns them into a search index on yo
 computer and serves it over MCP (Model Context Protocol), so Claude Code, Claude Desktop,
 Cursor or any other MCP client can look things up before it guesses.
 
+![The Living Brain dashboard in HUD mode, showing the ten sample notes](docs/dashboard.png)
+
 - One Python file. Standard library only. No cloud service, no packages to install.
 - Your Markdown notes stay the source of truth. The index can be deleted and rebuilt any time.
 - Each note carries a label (verified, unverified or idea), a date and tool versions, so the
@@ -53,7 +55,8 @@ Run these in a terminal, from the folder where you cloned this repo.
    ```bash
    python3 brain.py dashboard --open
    ```
-   The button in the top corner switches between the plain view and a HUD view.
+   The button in the top corner switches between the plain view and the HUD view shown
+   above. Hover a region of the brain to see which folder of notes it holds.
 5. Connect your AI tool (next section), then point the brain at your own notes (the section
    after that).
 
